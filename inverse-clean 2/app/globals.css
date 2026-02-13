@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --inverse-cyan: #00e6ff;
+  --bg-primary: #0C0F11;
+  --bg-secondary: #111518;
+  --bg-tertiary: #14181C;
+  --text-primary: #FFFFFF;
+  --text-secondary: #A9B4BE;
+  --text-tertiary: #6E7A84;
+  --border-default: #1C2227;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply bg-[#0C0F11] text-white;
+  }
+}
